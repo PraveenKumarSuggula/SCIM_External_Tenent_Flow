@@ -1,0 +1,6 @@
+@MSDCAR_SCIM_Prototype_HostAddress = http://localhost:5106
+
+GET {{MSDCAR_SCIM_Prototype_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
